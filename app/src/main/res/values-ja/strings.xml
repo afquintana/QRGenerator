@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">QRGenerator</string>
+    <string name="screen_title">QRGenerator</string>
+    <string name="screen_subtitle">テキスト、リンク、短いメッセージから見やすいQRコードを作成します。</string>
+    <string name="input_label">内容</string>
+    <string name="input_placeholder">URL、テキスト、メッセージを貼り付け</string>
+    <string name="generate_button">QRを生成</string>
+    <string name="generating_button">生成中</string>
+    <string name="qr_preview_description">生成されたQRコード</string>
+    <string name="empty_state">QRコードはここに表示されます。</string>
+    <string name="error_blank">QRコードを生成する前に内容を入力してください。</string>
+    <string name="error_generation">QRコードを生成できませんでした。短い内容で試してください。</string>
+</resources>

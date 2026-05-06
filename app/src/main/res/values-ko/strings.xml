@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">QRGenerator</string>
+    <string name="screen_title">QRGenerator</string>
+    <string name="screen_subtitle">텍스트, 링크 또는 짧은 메시지로 깔끔한 QR 코드를 만듭니다.</string>
+    <string name="input_label">내용</string>
+    <string name="input_placeholder">URL, 텍스트 또는 메시지를 붙여넣기</string>
+    <string name="generate_button">QR 생성</string>
+    <string name="generating_button">생성 중</string>
+    <string name="qr_preview_description">생성된 QR 코드</string>
+    <string name="empty_state">QR 코드가 여기에 표시됩니다.</string>
+    <string name="error_blank">QR 코드를 생성하기 전에 내용을 입력하세요.</string>
+    <string name="error_generation">QR 코드를 생성할 수 없습니다. 더 짧은 내용으로 시도하세요.</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">QRGenerator</string>
+    <string name="screen_title">QRGenerator</string>
+    <string name="screen_subtitle">Create clean QR codes from text, links, or any short message.</string>
+    <string name="input_label">Content</string>
+    <string name="input_placeholder">Paste a URL, text, or message</string>
+    <string name="generate_button">Generate QR</string>
+    <string name="generating_button">Generating</string>
+    <string name="qr_preview_description">Generated QR code</string>
+    <string name="empty_state">Your QR code will appear here.</string>
+    <string name="error_blank">Enter content before generating a QR code.</string>
+    <string name="error_generation">The QR code could not be generated. Try shorter content.</string>
+</resources>

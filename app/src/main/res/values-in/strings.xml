@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">QRGenerator</string>
+    <string name="screen_title">QRGenerator</string>
+    <string name="screen_subtitle">Buat kode QR yang rapi dari teks, tautan, atau pesan singkat.</string>
+    <string name="input_label">Konten</string>
+    <string name="input_placeholder">Tempel URL, teks, atau pesan</string>
+    <string name="generate_button">Buat QR</string>
+    <string name="generating_button">Membuat</string>
+    <string name="qr_preview_description">Kode QR yang dibuat</string>
+    <string name="empty_state">Kode QR Anda akan muncul di sini.</string>
+    <string name="error_blank">Masukkan konten sebelum membuat kode QR.</string>
+    <string name="error_generation">Kode QR tidak dapat dibuat. Coba konten yang lebih pendek.</string>
+</resources>

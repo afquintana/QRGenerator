@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">QRGenerator</string>
+    <string name="screen_title">QRGenerator</string>
+    <string name="screen_subtitle">انشئ رموز QR واضحة من النصوص او الروابط او الرسائل القصيرة.</string>
+    <string name="input_label">المحتوى</string>
+    <string name="input_placeholder">الصق رابطا او نصا او رسالة</string>
+    <string name="generate_button">انشاء QR</string>
+    <string name="generating_button">جار الانشاء</string>
+    <string name="qr_preview_description">رمز QR تم انشاؤه</string>
+    <string name="empty_state">سيظهر رمز QR هنا.</string>
+    <string name="error_blank">ادخل المحتوى قبل انشاء رمز QR.</string>
+    <string name="error_generation">تعذر انشاء رمز QR. جرب محتوى اقصر.</string>
+</resources>

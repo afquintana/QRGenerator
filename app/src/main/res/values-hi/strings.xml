@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">QRGenerator</string>
+    <string name="screen_title">QRGenerator</string>
+    <string name="screen_subtitle">Text, links, or short messages se clean QR code banayein.</string>
+    <string name="input_label">Content</string>
+    <string name="input_placeholder">URL, text, ya message paste karein</string>
+    <string name="generate_button">QR banayein</string>
+    <string name="generating_button">Ban raha hai</string>
+    <string name="qr_preview_description">Generated QR code</string>
+    <string name="empty_state">Aapka QR code yahan dikhega.</string>
+    <string name="error_blank">QR code banane se pehle content dalein.</string>
+    <string name="error_generation">QR code generate nahi ho saka. Chhota content try karein.</string>
+</resources>
